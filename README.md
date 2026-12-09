@@ -105,10 +105,13 @@ Giờ tính từ lúc bắt đầu thực hành; trên lịch của slide (trang
 
 ## 1. Thông tin người nộp
 
-- Họ và tên: <!-- Điền -->
-- Mã học viên: <!-- Điền -->
-- Lớp: <!-- Điền -->
-- Sản phẩm AI: <!-- Điền: một câu, sản phẩm làm gì, cho ai -->
+- Họ và tên: Đỗ Thị Thanh Bình
+- Mã học viên: 2A202603709
+- Lớp: L3 Track 1
+- Nhóm: làm một mình
+- Thành viên nhóm: Đỗ Thị Thanh Bình
+- Repo làm chung của nhóm: làm một mình
+- Sản phẩm AI: Mimir là trợ lý AI đọc biên bản họp online và nhóm chat, rồi cập nhật bảng việc (ai nhận, hạn khi nào, việc nào chưa ai nhận) cho nhóm trưởng hoặc nhóm phó của nhóm sinh viên.
 
 | Nhiệm vụ | File |
 |---|---|
